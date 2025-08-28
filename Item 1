@@ -1,0 +1,31 @@
+<?php
+class Rectangle {
+    public $width;
+    public $height;
+
+    // constructor with default values
+    function __construct($w = 1, $h = 1) {
+        $this->width = $w;
+        $this->height = $h;
+    }
+
+    // compute area
+    function getArea() {
+        return $this->width * $this->height;
+    }
+
+    // compute perimeter
+    function getPerimeter() {
+        return 2 * ($this->width + $this->height);
+    }
+}
+
+// testing
+$rect1 = new Rectangle();
+echo "Rectangle 1 Area: " . $rect1->getArea() . "<br>";
+echo "Rectangle 1 Perimeter: " . $rect1->getPerimeter() . "<br>";
+
+$rect2 = new Rectangle(5, 10);
+echo "Rectangle 2 Area: " . $rect2->getArea() . "<br>";
+echo "Rectangle 2 Perimeter: " . $rect2->getPerimeter() . "<br>";
+?>
